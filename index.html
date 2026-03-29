@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cobra Offiziell</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  background: url('background.png') no-repeat center center/cover;
+}
+
+/* Dark overlay */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* HEADER */
+header {
+  padding: 80px 20px;
+}
+
+.logo {
+  width: 180px;
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 20px #00ff66);
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+h1 {
+  font-size: 50px;
+  color: #00ff66;
+  text-shadow: 0 0 20px #00ff66;
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 15px 30px;
+  border: 2px solid #00ff66;
+  color: #00ff66;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00ff66;
+  color: black;
+  box-shadow: 0 0 20px #00ff66;
+}
+
+/* SECTIONS */
+.section {
+  padding: 60px 20px;
+}
+
+/* LIVE */
+.live {
+  color: red;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0.3; }
+}
+
+/* CARDS */
+.card {
+  background: #111;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,255,102,0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px #00ff66;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  color: #aaa;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" class="logo">
+  <h1>🐍 COBRA OFFIZIELL</h1>
+  <p>Gaming • Livestreams • Cobra Army</p>
+
+  <a href="https://twitch.tv/cobra_offiziell" class="btn">Watch Live</a>
+</header>
+
+<!-- LIVE -->
+<div class="section">
+  <h2 class="live">🔴 LIVE NOW</h2>
+  <p>Μπες τώρα στο stream και ζήσε την Cobra εμπειρία ⚡</p>
+  <a href="https://twitch.tv/cobra_offiziell" class="btn">Join Stream</a>
+</div>
+
+<!-- SOCIALS -->
+<div class="section">
+  <h2>🌐 Socials</h2>
+  <a href="https://www.twitch.tv/cobra_offiziell" class="btn">Twitch</a>
+  <a href="https://www.tiktok.com/@cobra_off1ziell" class="btn">TikTok</a>
+  <a href="https://www.instagram.com/cobra_off1ziell" class="btn">Instagram</a>
+  <a href="https://discord.gg/xXdWrz2YKC" class="btn">Discord</a>
+</div>
+
+<!-- ABOUT -->
+<div class="section">
+  <h2>🐍 About</h2>
+  <p>
+    Καλωσήρθες στο Cobra Offiziell!  
+    Gaming, livestreams και δυνατή κοινότητα.  
+    Γίνε μέρος της Cobra Army 🔥
+  </p>
+</div>
+
+<!-- SHOP -->
+<div class="section">
+  <h2>🛒 Cobra Merch</h2>
+
+  <div class="card">
+    <h3>Hoodie</h3>
+    <p>Join the Cobra Army</p>
+    <a href="#" class="btn">Buy Now</a>
+  </div>
+
+  <div class="card">
+    <h3>Stream Pack</h3>
+    <p>Upgrade your stream</p>
+    <a href="#" class="btn">Buy Now</a>
+  </div>
+
+</div>
+
+<!-- SUPPORT -->
+<div class="section">
+  <h2>💚 Support</h2>
+  <p>Στήριξε το stream και γίνε μέρος του inner circle 🐍</p>
+  <a href="#" class="btn">Donate</a>
+</div>
+
+<footer>
+  <p>© 2026 Cobra Offiziell</p>
+</footer>
+
+</body>
+</html>
